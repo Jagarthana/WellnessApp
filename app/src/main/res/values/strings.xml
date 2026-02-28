@@ -1,0 +1,59 @@
+<resources>
+    <string name="app_name">WellnessApp</string>
+    
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_habits">Habits</string>
+    <string name="nav_mood">Mood</string>
+    <string name="nav_settings">Settings</string>
+    
+    <!-- Home Screen -->
+    <string name="welcome_message">Welcome to WellnessApp</string>
+    <string name="today_habits">Today\'s Habits</string>
+    <string name="mood_today">How are you feeling today?</string>
+    <string name="hydration_reminder">Stay Hydrated!</string>
+    
+    <!-- Habits -->
+    <string name="add_habit">Add Habit</string>
+    <string name="edit_habit">Edit Habit</string>
+    <string name="delete_habit">Delete Habit</string>
+    <string name="habit_name">Habit Name</string>
+    <string name="habit_description">Description</string>
+    <string name="target_count">Target Count</string>
+    <string name="unit">Unit</string>
+    <string name="completed">Completed</string>
+    <string name="not_completed">Not Completed</string>
+    
+    <!-- Mood Journal -->
+    <string name="log_mood">Log Mood</string>
+    <string name="mood_note">How are you feeling?</string>
+    <string name="mood_history">Mood History</string>
+    <string name="select_emoji">Select an emoji</string>
+    
+    <!-- Settings -->
+    <string name="hydration_reminders">Hydration Reminders</string>
+    <string name="reminder_interval">Reminder Interval</string>
+    <string name="notifications">Notifications</string>
+    <string name="vibration">Vibration</string>
+    <string name="theme">Theme</string>
+    
+    <!-- Common -->
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="add">Add</string>
+    <string name="ok">OK</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    
+    <!-- Notifications -->
+    <string name="hydration_notification_title">Time to hydrate!</string>
+    <string name="hydration_notification_text">Don\'t forget to drink water to stay healthy.</string>
+    
+    <!-- Widget -->
+    <string name="widget_title">Today\'s Progress</string>
+    <string name="widget_habits_completed">Habits Completed</string>
+    <string name="widget_progress">Progress</string>
+    
+</resources>
